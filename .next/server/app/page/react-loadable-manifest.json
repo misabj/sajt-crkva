@@ -1,9 +1,0 @@
-{
-  "[project]/app/components/Countdown/page.js [app-client] (ecmascript, next/dynamic entry)": {
-    "id": "[project]/app/components/Countdown/page.js [app-client] (ecmascript, next/dynamic entry)",
-    "files": [
-      "static/chunks/app_components_Countdown_page_8cf764ae.js",
-      "static/chunks/app_components_Countdown_page_4635ad03.js"
-    ]
-  }
-}
