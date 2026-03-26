@@ -26,6 +26,13 @@ export default function Footer() {
             </p>
           </div>
 
+        {/* <div className="flex items-center gap-2">
+            <Phone className="w-5 h-5" />
+            <a href="tel:+381112752087" className="font-semibold hover:underline">
+              +381 11 2752 087
+            </a>
+          </div> */}
+
           <div className="flex items-center gap-2">
             <Mail className="w-5 h-5" />
             <a href="mailto:info@baptistickacrkva.rs" className="hover:underline">
